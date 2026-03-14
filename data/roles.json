@@ -1,0 +1,114 @@
+{
+  "roles": [
+    {
+      "roleName": "Full Stack Developer",
+      "category": "Full Stack",
+      "requiredSkills": ["JavaScript", "React", "Node.js", "MongoDB", "Express", "HTML", "CSS", "Git"],
+      "description": "Build complete web applications with frontend and backend expertise",
+      "averageSalary": 85000,
+      "jobOpenings": 15000,
+      "growthRate": "High",
+      "trendingSkills": ["React", "Node.js", "TypeScript"],
+      "marketDemand": 95
+    },
+    {
+      "roleName": "Frontend Developer",
+      "category": "Frontend",
+      "requiredSkills": ["React", "JavaScript", "HTML", "CSS", "Tailwind", "Git"],
+      "description": "Create responsive and interactive user interfaces",
+      "averageSalary": 75000,
+      "jobOpenings": 12000,
+      "growthRate": "High",
+      "trendingSkills": ["React", "Vue", "Angular"],
+      "marketDemand": 90
+    },
+    {
+      "roleName": "Backend Developer",
+      "category": "Backend",
+      "requiredSkills": ["Node.js", "Express", "MongoDB", "SQL", "REST API", "Git"],
+      "description": "Build scalable server-side applications and APIs",
+      "averageSalary": 80000,
+      "jobOpenings": 13000,
+      "growthRate": "High",
+      "trendingSkills": ["Node.js", "GraphQL", "Microservices"],
+      "marketDemand": 92
+    },
+    {
+      "roleName": "Data Scientist",
+      "category": "Data Science",
+      "requiredSkills": ["Python", "Machine Learning", "SQL", "Statistics", "Pandas", "NumPy"],
+      "description": "Analyze data and build predictive models",
+      "averageSalary": 95000,
+      "jobOpenings": 8000,
+      "growthRate": "Very High",
+      "trendingSkills": ["Python", "TensorFlow", "Deep Learning"],
+      "marketDemand": 88
+    },
+    {
+      "roleName": "AI/ML Engineer",
+      "category": "AI/ML",
+      "requiredSkills": ["Python", "TensorFlow", "PyTorch", "Deep Learning", "Machine Learning", "Computer Vision"],
+      "description": "Develop AI and machine learning solutions",
+      "averageSalary": 110000,
+      "jobOpenings": 7000,
+      "growthRate": "Very High",
+      "trendingSkills": ["TensorFlow", "PyTorch", "Transformers"],
+      "marketDemand": 85
+    },
+    {
+      "roleName": "DevOps Engineer",
+      "category": "DevOps",
+      "requiredSkills": ["Docker", "Kubernetes", "CI/CD", "AWS", "Git", "Linux"],
+      "description": "Manage infrastructure and deployment pipelines",
+      "averageSalary": 105000,
+      "jobOpenings": 6000,
+      "growthRate": "High",
+      "trendingSkills": ["Kubernetes", "AWS", "Docker"],
+      "marketDemand": 87
+    },
+    {
+      "roleName": "Cloud Architect",
+      "category": "Cloud",
+      "requiredSkills": ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "System Design"],
+      "description": "Design and manage cloud infrastructure",
+      "averageSalary": 130000,
+      "jobOpenings": 4500,
+      "growthRate": "Very High",
+      "trendingSkills": ["AWS", "Kubernetes", "Microservices"],
+      "marketDemand": 86
+    },
+    {
+      "roleName": "IoT Engineer",
+      "category": "IoT",
+      "requiredSkills": ["C++", "Python", "Embedded Systems", "Arduino", "Raspberry Pi", "Microcontrollers"],
+      "description": "Develop Internet of Things solutions",
+      "averageSalary": 90000,
+      "jobOpenings": 3500,
+      "growthRate": "High",
+      "trendingSkills": ["IoT", "Edge Computing", "5G"],
+      "marketDemand": 75
+    },
+    {
+      "roleName": "Cybersecurity Analyst",
+      "category": "Cybersecurity",
+      "requiredSkills": ["Linux", "Network Security", "Penetration Testing", "Python", "SQL", "Ethical Hacking"],
+      "description": "Protect systems and data from cyber threats",
+      "averageSalary": 100000,
+      "jobOpenings": 5000,
+      "growthRate": "Very High",
+      "trendingSkills": ["Ethical Hacking", "Network Security", "Cryptography"],
+      "marketDemand": 89
+    },
+    {
+      "roleName": "Mobile App Developer",
+      "category": "Mobile",
+      "requiredSkills": ["React Native", "JavaScript", "Git", "APIs", "MongoDB", "Responsive Design"],
+      "description": "Build mobile applications for iOS and Android",
+      "averageSalary": 85000,
+      "jobOpenings": 9000,
+      "growthRate": "High",
+      "trendingSkills": ["React Native", "Flutter", "Swift"],
+      "marketDemand": 88
+    }
+  ]
+}
